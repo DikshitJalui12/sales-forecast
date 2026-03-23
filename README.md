@@ -28,7 +28,7 @@ To run this project locally, you will need:
 ## 🚀 How to Run
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YourUsername/Sales-Demand-Forecasting-Java.git](https://github.com/YourUsername/Sales-Demand-Forecasting-Java.git)
+    git clone [https://github.com/DikshitJalui12/sales-forecast.git](https://github.com/DikshitJalui12/sales-forecast.git)
     cd Sales-Demand-Forecasting-Java
     ```
 2.  **Ensure data is present:**
